@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+   <entry key="COUNTRY:db_column_1">RESULT</entry>
+   <entry key="COUNTRY.INPUT:db_column_size">100</entry>
+   <entry key="COUNTRY:db_column_0">INPUT</entry>
+   <entry key="COUNTRY:db_table_type">TABLE</entry>
+   <entry key="COUNTRY.RESULT:db_column_not_null">false</entry>
+   <entry key="COUNTRY.RESULT:db_column_type">VARCHAR2</entry>
+   <entry key="root_descriptor_alias">COUNTRY</entry>
+   <entry key="COUNTRY.INPUT:db_column_type">VARCHAR2</entry>
+   <entry key="COUNTRY.INPUT:db_column_not_null">false</entry>
+   <entry key="COUNTRY.RESULT:db_column_size">100</entry>
+</properties>
